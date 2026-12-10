@@ -1,12 +1,12 @@
-## PassOP - Your Own Password Manager
+## PassManager - Your Own Password Manager
 
-PassOP is a secure and user-friendly password manager web application that helps individuals store, manage, and organize their login credentials in one place.
+PassManager is a secure and user-friendly password manager web application that helps individuals store, manage, and organize their login credentials in one place.
 
 ---
 
 ## Overview
 
-PassOP provides a simple interface for users to save, retrieve, edit, and delete their website credentials (site URL, username, and password). It features secure storage in MongoDB and a responsive React front-end with optional password visibility toggling.
+PassManager provides a simple interface for users to save, retrieve, edit, and delete their website credentials (site URL, username, and password). It features secure storage in MongoDB and a responsive React front-end with optional password visibility toggling.
 
 - **Secure Storage**: Credentials are stored in a MongoDB collection with unique IDs.
 - **User Interface**: React-based form for adding, editing, and deleting credentials.
@@ -104,13 +104,6 @@ See the deployed application running at:
 ## GitHub Repository
 
 [https://github.com/Prakash97971/Password_manager_app](https://github.com/Prakash97971/Password_manager_app)
-
----
-
-## Developed By
-
-Prakash Shaw
-[GitHub Profile](https://github.com/Prakash97971)
 
 ![App Screenshot](assets/Screenshot%202025-06-23%20005931.png)
 
