@@ -93,17 +93,7 @@ PassManager provides a simple interface for users to save, retrieve, edit, and d
 
 ---
 ---
-## Live Demo
 
-See the deployed application running at:
 
-[https://password-manager-mns08dprp-prakash270s-projects.vercel.app](https://password-manager-mns08dprp-prakash270s-projects.vercel.app)
 
----
-
-## GitHub Repository
-
-[https://github.com/Prakash97971/Password_manager_app](https://github.com/Prakash97971/Password_manager_app)
-
-![App Screenshot](assets/Screenshot%202025-06-23%20005931.png)
 
